@@ -23,7 +23,7 @@ const STRINGS = {
     boardTitle: "Үздік нәтижелер", boardEmpty: "Әлі нәтиже жоқ. Ойнап көр!",
     rotate: "📱↻\nТелефонды көлденең бұр",
     respawn: "Қайта оралдың!", stunned: "Есің кетті! 💫", magnet: "🧲 Магнит!", double: "✨ x2 ұпай!", time: "⏱ +10 сек!", sec: "с",
-    skin_default_suit: "Классикалық", skin_cyan_net_pro: "Көк тор Pro", skin_rose_suit: "Қызғылт", skin_gold_suit: "Алтын",
+    skin_default_suit: "Классикалық", skin_white: "White", skin_kageyama: "Kageyama", skin_green: "Green",
     mapname_classic: "Ғарыш алаңы", mapname_fourpads: "4 тақта", mapname_hover: "Қалықтау",
   },
   en: {
@@ -44,7 +44,7 @@ const STRINGS = {
     boardTitle: "Top scores", boardEmpty: "No scores yet. Give it a try!",
     rotate: "📱↻\nRotate your phone to landscape",
     respawn: "Back in the game!", stunned: "Dizzy! 💫", magnet: "🧲 Magnet!", double: "✨ x2 score!", time: "⏱ +10 sec!", sec: "s",
-    skin_default_suit: "Classic", skin_cyan_net_pro: "Blue Net Pro", skin_rose_suit: "Rose", skin_gold_suit: "Gold",
+    skin_default_suit: "Classic", skin_white: "White", skin_kageyama: "Kageyama", skin_green: "Green",
     mapname_classic: "Space Arena", mapname_fourpads: "4 Pads", mapname_hover: "Hover",
   },
   tr: {
@@ -65,7 +65,7 @@ const STRINGS = {
     boardTitle: "En iyi skorlar", boardEmpty: "Henüz skor yok. Bir dene!",
     rotate: "📱↻\nTelefonu yatay çevir",
     respawn: "Geri döndün!", stunned: "Sersemledin! 💫", magnet: "🧲 Mıknatıs!", double: "✨ 2x puan!", time: "⏱ +10 sn!", sec: "sn",
-    skin_default_suit: "Klasik", skin_cyan_net_pro: "Mavi Ağ Pro", skin_rose_suit: "Pembe", skin_gold_suit: "Altın",
+    skin_default_suit: "Klasik", skin_white: "White", skin_kageyama: "Kageyama", skin_green: "Green",
     mapname_classic: "Uzay Arenası", mapname_fourpads: "4 Platform", mapname_hover: "Süzülme",
   },
   ja: {
@@ -86,7 +86,7 @@ const STRINGS = {
     boardTitle: "ベストスコア", boardEmpty: "まだ記録がありません。挑戦しよう！",
     rotate: "📱↻\nスマホを横向きにしてください",
     respawn: "復活！", stunned: "目が回った！💫", magnet: "🧲 マグネット！", double: "✨ スコア2倍！", time: "⏱ +10秒！", sec: "秒",
-    skin_default_suit: "クラシック", skin_cyan_net_pro: "青いネットPro", skin_rose_suit: "ローズ", skin_gold_suit: "ゴールド",
+    skin_default_suit: "クラシック", skin_white: "White", skin_kageyama: "Kageyama", skin_green: "Green",
     mapname_classic: "宇宙アリーナ", mapname_fourpads: "4つの足場", mapname_hover: "浮遊",
   },
 };

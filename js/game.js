@@ -399,7 +399,7 @@ function drawEntity(e) {
 }
 
 function drawPlayer() {
-  const p = player, skin = currentSkin(), im = IMG.astro, n = netCenter();
+  const p = player, skin = currentSkin(), im = skin.img ? IMG[skin.img] : IMG.astro, n = netCenter();
   const hov = currentMap.hover;
   const R = CONFIG.netRadius * (1 + p.netPulse * 1.2);
 
@@ -426,10 +426,11 @@ function drawPlayer() {
   ctx.scale(1 - stretch * 0.5, 1 + stretch + Math.sin(clock * 3) * 0.012);
   if (p.invuln > 0 && state === "PLAYING" && Math.floor(clock * 20) % 2 === 0) ctx.globalAlpha = 0.5;
   if (ready(im)) {
-    ctx.scale(p.facing === 1 ? -1 : 1, 1);
+    ctx.scale((skin.faceRight ? 1 : -1) * p.facing, 1);
     ctx.shadowColor = skin.suit; ctx.shadowBlur = 10;
-    const h = ASTRO.drawH, w = h * im.naturalWidth / im.naturalHeight;
-    ctx.drawImage(im, -ASTRO.bodyCx * w, -ASTRO.feetY * h, w, h);
+    const A = skin.draw || ASTRO;
+    const h = A.drawH, w = h * im.naturalWidth / im.naturalHeight;
+    ctx.drawImage(im, -A.bodyCx * w, -A.feetY * h, w, h);
   } else {
     ctx.fillStyle = skin.suit; ctx.fillRect(-p.w / 2, -p.h, p.w, p.h);
   }

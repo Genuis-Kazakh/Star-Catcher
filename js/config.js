@@ -48,15 +48,22 @@ const MAPS = [
   },
 ];
 
-// Киімдер: атаулары i18n.js ішінде (skin_ + id)
+/* Скиндер: атаулары i18n.js ішінде (skin_ + id)
+   img   — ASSETS ішіндегі кілт (жоқ болса, негізгі astronaut.png)
+   draw  — суреттің өлшемі: drawH (биіктік), bodyCx (дене ортасы, 0..1), feetY (аяқ деңгейі, 0..1)
+   faceRight — сурет оңға қараса true */
 const SKINS = [
   { id: "default_suit", cost: 0,   suit: "#ffffff", net: "#3ff2ff" },
-  { id: "cyan_net_pro", cost: 200, suit: "#9fd0ff", net: "#6bb7ff" },
-  { id: "rose_suit",    cost: 300, suit: "#ffc2e2", net: "#ff7ad9" },
-  { id: "gold_suit",    cost: 500, suit: "#ffe08a", net: "#ffd34d" },
+  { id: "white",    cost: 400, suit: "#dfe8ff", net: "#9fc2ff", img: "skinWhite",
+    draw: { drawH: 112, bodyCx: 0.56, feetY: 0.985 } },
+  { id: "kageyama", cost: 600, suit: "#ffd9a0", net: "#ffb347", img: "skinKageyama",
+    draw: { drawH: 112, bodyCx: 0.54, feetY: 0.985 } },
+  { id: "green",    cost: 800, suit: "#7fe08a", net: "#ffd34d", img: "skinGreen", faceRight: true,
+    draw: { drawH: 100, bodyCx: 0.46, feetY: 0.985 } },
 ];
 
 const ASSETS = {
   bg: "background.jpg", astro: "astronaut.png", platform: "platform.png",
   star: "star.png", gold: "star_glow.png", meteor: "asteroid.png", power: "orb.png",
+  skinWhite: "White.png", skinKageyama: "Kageyama.png", skinGreen: "Green.png",
 };

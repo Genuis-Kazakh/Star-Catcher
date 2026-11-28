@@ -88,7 +88,7 @@ const UI = {
       const equipped = inv.equippedSkin === skin.id;
       const b = document.createElement("button");
       b.className = "skin" + (equipped ? " equipped" : "");
-      b.innerHTML = `<span class="swatch" style="background:${skin.suit};box-shadow:0 0 0 .2em ${skin.net}"></span>
+      b.innerHTML = `<span class="swatch" style="background:${skin.suit}${skin.img ? ` url(assets/${ASSETS[skin.img]}) center top / cover no-repeat` : ""};box-shadow:0 0 0 .2em ${skin.net}"></span>
                      <b>${t("skin_" + skin.id)}</b><small>${equipped ? t("equipped") : owned ? t("equip") : "⭐ " + skin.cost}</small>`;
       b.onclick = () => {
         if (!owned) {

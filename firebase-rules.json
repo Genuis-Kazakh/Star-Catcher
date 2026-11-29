@@ -1,0 +1,26 @@
+{
+  "rules": {
+    "leaderboard": {
+      ".read": true,
+      ".indexOn": ["score"],
+      "$key": {
+        ".write": "auth != null && (!data.exists() || data.child('uid').val() === auth.uid)",
+        ".validate": "!newData.exists() || (newData.hasChildren(['name','score','uid','ts']) && newData.child('uid').val() === auth.uid && newData.child('name').isString() && newData.child('name').val().length >= 3 && newData.child('name').val().length <= 14 && newData.child('score').isNumber() && newData.child('score').val() >= 0 && newData.child('score').val() <= 500000 && (!data.exists() || newData.child('score').val() > data.child('score').val()))"
+      }
+    },
+    "rooms": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && (!data.exists() || data.child('host/uid').val() === auth.uid)",
+        "guest": {
+          ".write": "auth != null && (!data.exists() || data.child('uid').val() === auth.uid)"
+        },
+        "players": {
+          "$uid": {
+            ".write": "auth != null && $uid === auth.uid"
+          }
+        }
+      }
+    }
+  }
+}

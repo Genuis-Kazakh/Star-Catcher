@@ -11,6 +11,7 @@ A space-themed 2D arcade game that runs in the browser and installs on your phon
 <img width="1305" height="727" alt="image" src="https://github.com/user-attachments/assets/7488eba8-ef26-42e7-a835-90f0ba912639" />
 <img width="1311" height="730" alt="image" src="https://github.com/user-attachments/assets/b92068ff-4030-42a6-90df-6f67fd666caf" />
 <img width="1320" height="732" alt="image" src="https://github.com/user-attachments/assets/e4d682bd-5b43-412b-89f8-d162b7a6ab22" />
+<img width="1600" height="736" alt="WhatsApp Image 2026-11-29 at 15 22 04" src="https://github.com/user-attachments/assets/a7bf821e-e086-4698-96ef-fa2966866550" />
 
 
 ---
